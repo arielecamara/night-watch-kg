@@ -33,12 +33,11 @@ HASHED_TOKENS = (
     (13, "17ea1c44618817c156042a6bc14e2a34779f6f502574dd2da708c771d1ee3542"),
 )
 # Exact strings that are allowed even though they contain a hashed token: the public repository
-# URL and the image name. Stored only as (length, SHA-256 of the exact string). An occurrence is
+# URL. Stored only as (length, SHA-256 of the exact string). An occurrence is
 # masked before scanning only when it stands alone: not preceded by [A-Za-z0-9.-], and followed by
 # the end of the text, a delimiter, or ".git" plus a delimiter. Anything else is still scanned.
 ALLOWED_EXACT = (
     (38, "39f9f95febdcda1fd12c37cdfcdd93c2b77b42f172b3d2aaaa37905427a15a19"),
-    (35, "68cd0da203b50c56bcd69f01febf12794d3884f9a8a481c76913b636a375b4b7"),
 )
 _ALLOWED_BEFORE_BAD = re.compile(r"[A-Za-z0-9.\-]")
 _ALLOWED_AFTER = re.compile(r"(?:\.git)?(?=$|[\s/:)\]`'\"<>#?,;])")
