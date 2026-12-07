@@ -1,0 +1,24 @@
+# Data (raw and derived scientific datasets stay local, never committed)
+data/
+
+# Release assets built outside git (for example the Neo4j dump)
+release-assets/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
